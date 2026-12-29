@@ -1,0 +1,1 @@
+export default {content:['./src/DeliveryRobot.tsx','./src/shell.html'],theme:{extend:{screens:{wide:'900px'},colors:{studio:'#1b1c1e',panel:'#26282b',paper:'#f3f2ee',ink:'#161718',mute:'#b0b4b8',coral:'#ff6b57',go:'#3ddc8a',sky:'#58cfe6',wheel:'#f4c20d'},fontFamily:{sans:['Barlow','"Helvetica Neue"','Arial','sans-serif']}}}}

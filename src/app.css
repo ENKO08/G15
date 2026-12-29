@@ -1,0 +1,5 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html,body,#root{height:100%}
+body{margin:0;background:#1b1c1e;color:#f3f2ee;color-scheme:dark;overflow:hidden}
+input[type=range]{accent-color:#f3f2ee;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}

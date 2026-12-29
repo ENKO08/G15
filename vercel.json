@@ -1,0 +1,5 @@
+{
+  "framework": null,
+  "buildCommand": "npm run build && mkdir -p public && cp index.html vendor.js public/",
+  "outputDirectory": "public"
+}

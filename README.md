@@ -21,7 +21,11 @@ npm run check
 npm run build
 ```
 
-This rebuilds `index.html` and `vendor.js`. Commit both, because GitHub Pages serves them from the root of `main`.
+This rebuilds `index.html` and `vendor.js`. Commit both, so the page also opens straight from the repository.
+
+## Deploy it
+
+Import the repository in Vercel. `vercel.json` builds the site and publishes only `index.html` and `vendor.js`, so nothing else in the repository goes on the website. Each push to `main` deploys again.
 
 ## Good to know
 
